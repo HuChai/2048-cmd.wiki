@@ -1,5 +1,5 @@
 Welcome to the 2048-cmd wiki!  
-The game is here→[click here](github.com/HuChai/2048-cmd/release)   
+The game is here→[click here](https://github.com/HuChai/2048-cmd/release)   
   
  
 0.0.1(beta):There is a possibility that the blocks will be misplaced and the dead will not be able to respawn.  
