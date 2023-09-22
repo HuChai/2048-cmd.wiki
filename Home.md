@@ -6,6 +6,10 @@ The game is here→[click here](https://github.com/HuChai/2048-cmd/releases/)
 source code:[click here](https://github.com/HuChai/2048-cmd/releases/download/0.0.1-beta/main.cpp)  
 exe:[click here](https://github.com/HuChai/2048-cmd/releases/download/0.0.1-beta/main.exe)  
   
-0.0.1:The most common mechanism, no bugs.  
-source code:[click here](https://github.com/HuChai/2048-cmd/releases/download/0.0.1-beta/main.cpp)  
-exe:[click here](https://github.com/HuChai/2048-cmd/releases/download/0.0.1-beta/main.exe)
+0.0.1(debug):The most common mechanism, no bugs.  
+source code:[click here](https://github.com/HuChai/2048-cmd/releases/download/0.0.1-debug/main.cpp)  
+exe:[click here](https://github.com/HuChai/2048-cmd/releases/download/0.0.1-debug/main.exe)  
+  
+0.0.2:Normal gameplay as well as save services.  
+source code:[click here](https://github.com/HuChai/2048-cmd/releases/download/0.0.2/main.cpp)  
+exe:[click here](https://github.com/HuChai/2048-cmd/releases/download/0.0.2/main.exe)
